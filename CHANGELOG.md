@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.11.2](https://github.com/tristantheb/history-content/compare/v2.11.1...v2.11.2) (2026-11-30)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump @types/node from 26.6.5 to 26.6.11 ([#467](https://github.com/tristantheb/history-content/issues/467)) ([422f3b8](https://github.com/tristantheb/history-content/commit/422f3b843298286a988f6a86c3132071bb0fe5cb))
+* **deps-dev:** bump @vitejs/plugin-react from 6.1.2 to 6.3.0 ([#453](https://github.com/tristantheb/history-content/issues/453)) ([3d71857](https://github.com/tristantheb/history-content/commit/3d71857cedbb655a2369b19d0efcfec9f8afd8fd))
+* **deps-dev:** bump knip from 6.41.0 to 6.48.0 ([#466](https://github.com/tristantheb/history-content/issues/466)) ([f2e5cc6](https://github.com/tristantheb/history-content/commit/f2e5cc6d0ccf8ce2c0e53a107b51b0cbaf5e3490))
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#462](https://github.com/tristantheb/history-content/issues/462)) ([e5cfd08](https://github.com/tristantheb/history-content/commit/e5cfd08409f86952242624b4bff5957eefa85040))
+* **deps-dev:** bump stylelint-config-standard from 41.0.0 to 41.1.0 ([#468](https://github.com/tristantheb/history-content/issues/468)) ([977bc18](https://github.com/tristantheb/history-content/commit/977bc186019e10b2ff8d386ba8c78727c0cfeaa8))
+* **deps-dev:** bump the eslint group across 1 directory with 4 updates ([#457](https://github.com/tristantheb/history-content/issues/457)) ([cb428a3](https://github.com/tristantheb/history-content/commit/cb428a386209655280b26fe796f862185b05e544))
+* **deps-dev:** bump vite from 8.3.4 to 8.4.0 ([#465](https://github.com/tristantheb/history-content/issues/465)) ([7738a41](https://github.com/tristantheb/history-content/commit/7738a41b4fcef026f2e13553d7214a23b230865c))
+* **deps:** bump @highcharts/react from 5.4.0 to 5.5.0 ([#461](https://github.com/tristantheb/history-content/issues/461)) ([50a5eef](https://github.com/tristantheb/history-content/commit/50a5eef0d429b06e5f2c34af086f85b59e28cf7a))
+* **deps:** bump lucide-react from 1.70.0 to 1.82.0 ([#463](https://github.com/tristantheb/history-content/issues/463)) ([c74e40f](https://github.com/tristantheb/history-content/commit/c74e40fe1ada431ef66dec19545824ae4f4555fe))
+* **deps:** bump node from 24.22.1 to 26 ([5ea2d15](https://github.com/tristantheb/history-content/commit/5ea2d156c5d480900f25e34429cdbf673fd31920))
+* **deps:** bump the codeql-action group across 1 directory with 2 updates ([#448](https://github.com/tristantheb/history-content/issues/448)) ([81319f9](https://github.com/tristantheb/history-content/commit/81319f97d7b2eea03a817f85004f5afeae4556fe))
+* **deps:** bump the react group across 1 directory with 2 updates ([#464](https://github.com/tristantheb/history-content/issues/464)) ([1b276e4](https://github.com/tristantheb/history-content/commit/1b276e464fdfac5a10e2b6362a33057e840b4e64))
+* **deps:** sync dependencies versions ([ac6b692](https://github.com/tristantheb/history-content/commit/ac6b69239b94cbd964660c9f3ca9fced0a9bfbbf))
+
 ## [2.11.1](https://github.com/tristantheb/history-content/compare/v2.11.0...v2.11.1) (2026-11-09)
 
 
