@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.11.3](https://github.com/tristantheb/history-content/compare/v2.11.2...v2.11.3) (2026-12-11)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#469](https://github.com/tristantheb/history-content/issues/469)) ([aca65f2](https://github.com/tristantheb/history-content/commit/aca65f2ab64e68766371cfa1e8fb7d9f71f338b5))
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.12 ([#470](https://github.com/tristantheb/history-content/issues/470)) ([bc1aacb](https://github.com/tristantheb/history-content/commit/bc1aacbb4e13d3854ef0c044f1befdef4732608b))
+
 ## [2.11.2](https://github.com/tristantheb/history-content/compare/v2.11.1...v2.11.2) (2026-11-30)
 
 
