@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.11.3](https://github.com/tristantheb/history-content/compare/v2.11.2...v2.11.3) (2026-12-21)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump @types/node from 26.6.11 to 26.6.12 ([#482](https://github.com/tristantheb/history-content/issues/482)) ([c317a6e](https://github.com/tristantheb/history-content/commit/c317a6efbc9308814373db3be39a98ba5a7c4f09))
+* **deps-dev:** bump @vitejs/plugin-react from 6.3.0 to 6.3.1 ([#474](https://github.com/tristantheb/history-content/issues/474)) ([809f9e9](https://github.com/tristantheb/history-content/commit/809f9e9de4c1d2c59f60283055737d4bdae99c4e))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#469](https://github.com/tristantheb/history-content/issues/469)) ([aca65f2](https://github.com/tristantheb/history-content/commit/aca65f2ab64e68766371cfa1e8fb7d9f71f338b5))
+* **deps-dev:** bump knip from 6.49.0 to 6.56.2 ([#494](https://github.com/tristantheb/history-content/issues/494)) ([956cf1d](https://github.com/tristantheb/history-content/commit/956cf1d76d8126832fb045d5695e5d25891b37b3))
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.3 ([#490](https://github.com/tristantheb/history-content/issues/490)) ([fc8bca4](https://github.com/tristantheb/history-content/commit/fc8bca40683f461d2b154a1fdf1f6c829c04544f))
+* **deps-dev:** bump minimatch from 11.0.9 to 11.0.12 ([#470](https://github.com/tristantheb/history-content/issues/470)) ([bc1aacb](https://github.com/tristantheb/history-content/commit/bc1aacbb4e13d3854ef0c044f1befdef4732608b))
+* **deps-dev:** bump stylelint from 18.1.0 to 18.2.0 ([#476](https://github.com/tristantheb/history-content/issues/476)) ([bdc9534](https://github.com/tristantheb/history-content/commit/bdc95345e23ea12906627093611c9e05423f9ad6))
+* **deps-dev:** bump the eslint group across 1 directory with 4 updates ([#491](https://github.com/tristantheb/history-content/issues/491)) ([204bf60](https://github.com/tristantheb/history-content/commit/204bf60f39ecd9455970b59f22d527069691a1e6))
+* **deps-dev:** bump typescript from 6.0.3 to 7.1.2 ([#493](https://github.com/tristantheb/history-content/issues/493)) ([2e5310d](https://github.com/tristantheb/history-content/commit/2e5310dcdad9cc60275e680c47ef1d259c74a65c))
+* **deps-dev:** bump vite from 8.4.0 to 8.4.4 ([#495](https://github.com/tristantheb/history-content/issues/495)) ([5eadae4](https://github.com/tristantheb/history-content/commit/5eadae4ce0b0d0f73aa10c28da081685a1567e5b))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#471](https://github.com/tristantheb/history-content/issues/471)) ([976be18](https://github.com/tristantheb/history-content/commit/976be189e615272fc21d5805a4c90bfe10b4b3c8))
+* **deps:** bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 ([#488](https://github.com/tristantheb/history-content/issues/488)) ([2895a6d](https://github.com/tristantheb/history-content/commit/2895a6da49089e7162455bd463c9657fde7cd753))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.3 ([#487](https://github.com/tristantheb/history-content/issues/487)) ([83759c3](https://github.com/tristantheb/history-content/commit/83759c3f474f159948d6bebfeb576ed427492426))
+* **deps:** bump lucide-react from 1.84.0 to 1.94.0 ([#492](https://github.com/tristantheb/history-content/issues/492)) ([392bccf](https://github.com/tristantheb/history-content/commit/392bccf3a3540b3c01b442129d440b34278c97ca))
+* **deps:** bump the codeql-action group with 2 updates ([#478](https://github.com/tristantheb/history-content/issues/478)) ([d2cfdd9](https://github.com/tristantheb/history-content/commit/d2cfdd9408c236a8f9cb9d4296f0765ad5fbfa61))
+* **deps:** bump the react group across 1 directory with 2 updates ([#489](https://github.com/tristantheb/history-content/issues/489)) ([c96cd2a](https://github.com/tristantheb/history-content/commit/c96cd2adc691494f185c5a60390ddcec43bcb3a8))
+
 ## [2.11.2](https://github.com/tristantheb/history-content/compare/v2.11.1...v2.11.2) (2026-11-30)
 
 
