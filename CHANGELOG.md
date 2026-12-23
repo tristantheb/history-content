@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.11.4](https://github.com/tristantheb/history-content/compare/v2.11.3...v2.11.4) (2026-12-23)
+
+
+### Miscellaneous
+
+* **deps:** bump all deps and dev deps version ([467e2cd](https://github.com/tristantheb/history-content/commit/467e2cd373ec997b17bee9f298ec74899560122d))
+
+
+### Bug Fixes
+
+* **deps:** lock typescript version to 6.x ([b9ea0e3](https://github.com/tristantheb/history-content/commit/b9ea0e3d684c70b21977626fbab14e1f18240c71))
+
 ## [2.11.3](https://github.com/tristantheb/history-content/compare/v2.11.2...v2.11.3) (2026-12-21)
 
 
